@@ -66,6 +66,10 @@
 		{
 			"Name": "PCGExtendedToolkit",
 			"Enabled": false
+		},
+		{
+			"Name": "AIAssistant",
+			"Enabled": true
 		}
 	]
 }
